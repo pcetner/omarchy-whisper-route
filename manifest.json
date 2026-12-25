@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pcetner.whisper-route",
+  "name": "Superwhisper + Whisper Route",
+  "version": "0.5.0",
+  "author": "pcetner",
+  "description": "Superwhisper panel with configurable automatic processing.",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Router.qml",
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Superwhisper + Whisper Route",
+    "description": "Superwhisper panel with configurable automatic processing.",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "schema": [
+      {
+        "key": "iconSize",
+        "type": "integer",
+        "label": "Icon size",
+        "min": 8,
+        "max": 24,
+        "step": 1,
+        "defaultValue": 20
+      }
+    ],
+    "defaults": {
+      "iconSize": 20
+    }
+  },
+  "license": "MIT"
+}
